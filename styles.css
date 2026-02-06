@@ -1,0 +1,67 @@
+@font-face {
+    font-family: 'Oswald-Bold';
+    src: url('fonts/Oswald-Bold.ttf') format('truetype');
+    font-weight: 700; /* Bold начертание */
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Lobster-Regular';
+    src: url('fonts/Lobster-Regular.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Anton-Regular';
+    src: url('fonts/Anton-Regular.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'GravitasOne-Regular';
+    src: url('fonts/GravitasOne-Regular.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+h1 {
+    font-family: 'Oswald-Bold', cursive;
+    font-weight: 400;
+    font-size: 2.5rem;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: 'Lobster-Regular', cursive;
+    font-weight: 400;
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-left: 40px;
+}
+
+h3 {
+    font-family: 'Anton-Regular', cursive;
+    font-weight: 400;
+    font-size: 1.7rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-left: 70px;
+}
+
+p {
+    font-family: 'GravitasOne-Regular', cursive;
+    font-weight: 400;
+    font-size: 1.2rem;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
